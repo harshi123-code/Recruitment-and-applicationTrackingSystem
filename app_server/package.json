@@ -1,0 +1,12 @@
+{
+  "name": "app-server",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "jade": "^0.29.0"
+  }
+}
